@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Guide to Namaz</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        darkBg: '#0f0518',   /* Deeper, darker purple */
+                        darkCard: '#1f1033'  /* Darker purple for cards */
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body
+    class="bg-slate-50 dark:bg-darkBg text-slate-800 dark:text-slate-200 transition-colors duration-300 font-[Inter] min-h-screen flex flex-col">
+
+    <header class="sticky top-0 z-50 glass-header border-b border-slate-200 dark:border-purple-900/50">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <h1 class="text-2xl font-semibold tracking-tight text-emerald-700 dark:text-emerald-400">
+                Guide to Namaz
+            </h1>
+
+            <nav class="flex gap-6 text-sm font-medium">
+                <button class="nav-btn active text-emerald-600 dark:text-emerald-400 border-b-2 border-emerald-500 pb-1"
+                    data-target="namaz-section">Namaz</button>
+                <button
+                    class="nav-btn text-slate-500 hover:text-emerald-600 dark:text-slate-400 dark:hover:text-emerald-400 pb-1 transition-colors"
+                    data-target="about-section">About</button>
+                <button
+                    class="nav-btn text-slate-500 hover:text-emerald-600 dark:text-slate-400 dark:hover:text-emerald-400 pb-1 transition-colors"
+                    data-target="report-section">Report</button>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <select id="lang-select"
+                    class="bg-white dark:bg-darkCard border border-slate-300 dark:border-purple-800 rounded-md px-3 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 transition-colors cursor-pointer">
+                    <option value="english">English</option>
+                    <option value="hindi">हिंदी (Hindi)</option>
+                    <option value="bengali">বাংলা (Bengali)</option>
+                </select>
+
+                <button id="theme-toggle"
+                    class="p-2 rounded-full hover:bg-slate-200 dark:hover:bg-purple-800 transition-colors">
+                    <svg id="theme-icon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z">
+                        </path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 py-8 w-full flex-grow">
+
+        <section id="namaz-section" class="content-section block">
+            <div>
+                <h3>Being a human, I may have made some mistake so please cross-check with the provided reference because <a href="https://sunnah.com/riyadussalihin:1547">"It is enough for a man to prove himself a liar when he goes on narrating whatever he hears."-Riyad as-Salihin 1547,</a> and
+                    correct me if any mistake found.</h3>
+            </div>
+            <div id="namaz-container" class="grid gap-6">
+            </div>
+        </section>
+
+        <section id="about-section" class="content-section hidden">
+            <div class="glass-card rounded-xl p-8 max-w-2xl mx-auto text-center">
+                <h2 class="text-3xl font-semibold text-emerald-600 dark:text-emerald-400 mb-6">About This Platform</h2>
+                <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
+                    The purpose of this website is to provide a clean, accessible, and accurate guide to performing
+                    Namaz (Salah). It offers step-by-step instructions, complete with authentic references, Arabic text,
+                    transliteration, and multilingual translations.
+                </p>
+                <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+                    Built with a focus on user experience, this platform aims to help beginners learn the foundations of
+                    prayer and assist others in perfecting their daily worship with ease, directly from any device.
+                </p>
+            </div>
+        </section>
+
+        <section id="report-section" class="content-section hidden">
+            <div class="glass-card rounded-xl p-8 max-w-2xl mx-auto text-center">
+                <h2 class="text-3xl font-semibold text-emerald-600 dark:text-emerald-400 mb-6">Report an Issue</h2>
+                <p class="text-slate-700 dark:text-slate-300 leading-relaxed mb-8">
+                    If you spot any type of mistranslations or technical bugs on this website, please let us know. We
+                    strive for absolute accuracy in sharing religious knowledge and appreciate your help in correcting
+                    any mistakes.
+                </p>
+                <a href="mailto:aashiqrahaman135@gmail.com?subject=Bug/Mistake%20Report%20-%20Namaz%20Guide&body=Hello,%20I%20would%20like%20to%20report%20the%20following%20issue%20on%20the%20website:%0A%0A"
+                    class="inline-block bg-emerald-600 hover:bg-emerald-700 text-white font-medium py-3 px-6 rounded-lg transition-colors duration-300">
+                    Send an Email to Report
+                </a>
+                <p class="text-sm text-slate-500 dark:text-slate-400 mt-6">
+                    Or email directly at: <span class="font-semibold">aashiqrahaman135@gmail.com</span>
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
